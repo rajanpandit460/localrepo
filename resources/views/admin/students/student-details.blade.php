@@ -18,7 +18,7 @@
 
     <form action="#">
         <div class="content-card">
-            <div class="content-body">
+            <div class="content-thead01">
                 <div class="row">
                     <div class="col-md-3">
                         <label for="">Class</label>
@@ -48,11 +48,9 @@
                     </div>
                 </div>
             </div>
-        </div>
 
-        <div class="content-card">
-            <div class="content-body">
-                <ul class="nav nav-tabs s-lv-nav-tabs custom-tabs mb-4">
+            <div class="content-tbody01">
+                <ul class="nav nav-tabs s-lv-nav-tabs custom-tabs mb-3">
                     <li class="nav-item">
                         <button class="nav-link active"
                             data-bs-toggle="tab"
@@ -95,6 +93,32 @@
                                         <th class="text-end">Action</th>
                                     </tr>
                                 </thead>
+
+                                <tbody>
+
+                                    <tr>
+                                    
+                                        <td>20011</td>
+                                        <td><a href="{{ route('admin.student-view-details')}}">Mark Willy</a></td>
+                                        <td>0021</td>
+                                        <td>1800011</td>
+                                        <td>Jack Sparrow</td>
+                                        <td>Mail</td>
+                                        <td>12/01/2000</td>
+                                        <td>General</td>
+                                        <td>+123 9988568</td>
+
+
+                                        <td>
+                                            <button class="btn btn-sm btn-light">
+                                                <i class="fa-solid fa-ellipsis"></i>
+                                            </button>
+                                        </td>
+                                    </tr>
+
+                                    
+
+                                </tbody>
 
                                 <tbody>
 

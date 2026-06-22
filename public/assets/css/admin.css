@@ -30,7 +30,7 @@ ul{ margin:0; padding:0; list-style:none; }
 table thead th {font-size: 15px;font-weight: 600;}
 table tbody td {font-size: 14px; font-weight: 500;}
 .btn{ font-size: 14px; font-weight: 600; border-radius: 4px;}
-.primary-btn{ background-color: var(--btn-primary); color: var(--btn-primary-text);}
+.primary-btn{ background-color: var(--btn-primary); color: var(--btn-primary-text); padding: 7px 14px;}
 .primary-btn:hover, .primary-btn:focus, .primary-btn:active{ background-color: var(--btn-primary-hover-bg) !important; color: var(--btn-primary-hover-text) !important;}
 
 .layout-content { background: var(--bg-900); border-radius: var(--border-radius); }
@@ -38,9 +38,11 @@ table tbody td {font-size: 14px; font-weight: 500;}
 .content-card .fs-20 { background: #dbdbdb; padding: 10px 12px; font-size: 18px; line-height: 27px; font-weight: 600; margin: 0;} 
 .box-header { border-color: #D9D9D9; }
 .content-body .row { row-gap: 8px; }
-.content-body label { font-size: 14px; font-weight: 600; margin-bottom: 4px; }
+.content-card label { font-size: 14px; font-weight: 600; margin-bottom: 4px; }
 .content-card .form-control, .content-card .form-select { font-size: 14px; box-shadow: none; outline: none; padding: 7px 12px; }
 .content-card .form-control:focus, .content-card .form-select:focus { border-color: var(--primary); }
+.head-row1 .input-box .form-check { display: inline-block; margin-left: 8px; } 
+.head-row1 .input-box .form-check label { margin: 4px 0 0; }
 
 /* .breadcrumb-item + .breadcrumb-item::before { font-family: "FontAwesome"; content: "\f054"; font-size: 15px;} */
 .breadcrumb-item.active::before{ color: var(--primary);}
@@ -260,10 +262,11 @@ table tbody td {font-size: 14px; font-weight: 500;}
 .content-thead01 {padding: 20px 12px;}
 .content-tbody01 thead th { background: #e8e8e8; padding: 12px 6px; } 
 .content-tbody01 tbody td { padding: 8px 6px;}
-.content-tbody01 thead tr th:first-child { padding-left: 16px; } 
-.content-tbody01 tbody tr td:first-child { padding-left: 16px; }
-.content-tbody01 .form-check-input {margin: 0;border-radius: 0 !important;padding: 8px;border-color: #000000;width: 18px;height: 18px;}
+.content-tbody01 thead tr th:first-child, .content-tbody01 tbody tr td:first-child { padding-left: 16px; } 
+.content-tbody01 thead tr th:last-child, .content-tbody01 tbody tr td:last-child  { padding-right: 16px;}
+.content-tbody01 input[type=checkbox] {margin: 0;border-radius: 0 !important;padding: 8px;border-color: #000000;width: 18px;height: 18px;}
 .content-thead01 .primary-btn {min-width: 120px;}
+.content-thead01 .primary-btn i{ color: #FFFFFF;}
 
 @media(min-width:992px){
 

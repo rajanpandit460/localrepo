@@ -20,6 +20,10 @@ Route::get('/student/search', function () {
     return view('admin.students.student-details');
 })->name('admin.student-details');
 
+Route::get('/student/view', function () {
+    return view('admin.students.student-view-details');
+})->name('admin.student-view-details');
+
 Route::get('/student/all-students', function () {
     return view('admin.students.all-students');
 })->name('admin.all-students');
